@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- 
+        Student Name: Zaki Atef Abu Zarqa
+        University ID: 1320233109
+        Course: Web Development 1 - Assignment 6: Animated Portfolio
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الأعمال المتحرك - زكي عاطف أبو زرقة</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <h2>زكي <span>أبو زرقة</span></h2>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#portfolio">الأعمال</a></li>
+                <li><a href="#skills">المهارات</a></li>
+                <li><a href="#contact">التواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <span class="badge">مهندس حاسوب &amp; مطور ويب</span>
+                <h1>معرض الأعمال التفاعلي والمتحرك</h1>
+                <p>مرحباً بك! أعرض هنا أحدث مشاريعي في تطوير الويب والأنظمة المدمجة مع إضافة تأثيرات وحركات تفاعلية باستخدام CSS3.</p>
+                <a href="#portfolio" class="btn-animate">شاهد أعمالي</a>
+            </div>
+            <div class="hero-avatar">
+                <div class="avatar-ring"></div>
+                <img src="profile.jpg" alt="زكي عاطف أبو زرقة">
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section">
+            <h2 class="section-title">معرض المشاريع</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250" alt="مشروع السيرة الذاتية">
+                        <div class="overlay">
+                            <a href="#" class="view-btn">معاينة المشروع</a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>مشروع CV المنسق</h3>
+                        <p>تصميم وتنسيق سيرة ذاتية تفاعلية باستعمال عناصر CSS الحديثة.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250" alt="واجهة الهبوط">
+                        <div class="overlay">
+                            <a href="#" class="view-btn">معاينة المشروع</a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>واجهة Landing Page</h3>
+                        <p>تصميم واجهة هبوط متكاملة تعتمد على Grid و Flexbox.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250" alt="نموذج التسجيل">
+                        <div class="overlay">
+                            <a href="#" class="view-btn">معاينة المشروع</a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>نموذج التسجيل التفاعلي</h3>
+                        <p>نموذج إدخال بيانات متكامل مع التحقق والتحكّم بالوسوم.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <h2 class="section-title">المهارات والتقنيات</h2>
+            <div class="skills-container">
+                <div class="skill-box">HTML5 &amp; Semantics</div>
+                <div class="skill-box">CSS Animations</div>
+                <div class="skill-box">Flexbox &amp; Grid</div>
+                <div class="skill-box">Git &amp; GitHub</div>
+                <div class="skill-box">Embedded Systems</div>
+                <div class="skill-box">Problem Solving</div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <p>&copy; 2026 زكي عاطف أبو زرقة (ID: 1320233109). جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
